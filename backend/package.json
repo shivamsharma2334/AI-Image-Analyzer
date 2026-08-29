@@ -1,0 +1,25 @@
+{
+  "name": "image-analyzer-api",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "build": "node build.mjs",
+    "seed:admin": "node src/seed-admin.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.75",
+    "@langchain/groq": "^0.2.2",
+    "@langchain/langgraph": "^0.2.65",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": { "esbuild": "^0.25.9" }
+}
