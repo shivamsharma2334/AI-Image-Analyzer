@@ -45,4 +45,4 @@ if (existsSync(publicDir)) {
   app.use((req, res) => req.path.startsWith("/api") ? res.status(404).json({ message: "Not found" }) : res.sendFile(path.join(publicDir, "index.html")));
 }
 app.use((err, req, res, next) => { console.error(err); res.status(500).json({ message: err.message || "Server error" }); });
-app.listen(PORT, () => console.log(`Image Analyzer API listening on :${PORT}`));
+app.listen(PORT, "0.0.0.0", () => console.log(`Image Analyzer API listening on :${PORT}`));
